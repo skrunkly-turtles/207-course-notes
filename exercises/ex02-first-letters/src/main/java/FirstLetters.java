@@ -26,6 +26,17 @@ public class FirstLetters {
      */
     public static String firstLetters(String words) {
         // TODO: complete
-        return "";
+        boolean b = true;
+        String f = "";
+        for(int i=0; i<words.length(); i++){
+            if(b){
+                f += words.charAt(i);
+                b = false;
+            }
+            if(words.charAt(i) == ' '){
+                b = true;
+            }
+        }
+        return f;
     }
 }
