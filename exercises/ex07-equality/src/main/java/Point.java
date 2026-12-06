@@ -48,7 +48,7 @@ public class Point {
   public String toString() {
     // TODO
 
-    return "(" + getX() + "," + getY() + ")";
+    return "(" + getX() + ", " + getY() + ")";
   }
 
   /**
