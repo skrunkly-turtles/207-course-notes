@@ -1,19 +1,26 @@
 /**
- * This is the answer to exercise 5
+ * This is the answer to exercise 5.
  */
 public class Rectangle {
 
   private double width;
   private double height;
 
+  /**
+   * Constructs a rectangle with the given dimensions.
+   *
+   * @param w the width of the rectangle
+   * @param h the height of the rectangle
+   */
   public Rectangle(double w, double h) {
     this.width = w;
     this.height = h;
   }
 
   /**
+   * Computes the area of the rectangle.
    *
-   * @return Returns the area of the rectangle object.
+   * @return the area of the rectangle
    */
   public double area() {
     return width * height;
@@ -22,7 +29,7 @@ public class Rectangle {
   /**
    * Scales the rectangle.
    *
-   * @param factor Scales rectangle by factor.
+   * @param factor the factor by which to scale the width and height
    */
   public void scale(double factor) {
     width = width * factor;
@@ -30,9 +37,10 @@ public class Rectangle {
   }
 
   /**
+   * Checks whether this rectangle is larger than another.
    *
-   * @param other Checks if this rectangle is larger than other.
-   * @return Returns a boolean.
+   * @param other the rectangle to compare against
+   * @return true if this rectangle's area is greater than other's area
    */
   public boolean isLargerThan(Rectangle other) {
     return area() > other.area();
